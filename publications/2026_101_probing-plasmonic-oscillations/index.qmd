@@ -9,6 +9,6 @@ journ: "submitted"
 issue: 
 page: 
 year: 2026
-pub_number: 100
+pub_number: 101
 image: "featured.jpg"
 ---

@@ -32,9 +32,9 @@
   {
     "listing": "/publications/index.html",
     "items": [
-      "/publications/2026_102_unified-light-matter-metric/index.html",
-      "/publications/2026_101_conservation of pseudo/index.html",
-      "/publications/2026_100_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_102_conservation of pseudo/index.html",
+      "/publications/2026_101_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_100_unified-light-matter-metric/index.html",
       "/publications/2026_099_four-in-one-parallel/index.html",
       "/publications/2025_098_circularly-polarized/index.html",
       "/publications/2025_097_spatial-distribution-and/index.html",
@@ -186,9 +186,9 @@
   {
     "listing": "/people/masiello-david/index.html",
     "items": [
-      "/publications/2026_102_unified-light-matter-metric/index.html",
-      "/publications/2026_101_conservation of pseudo/index.html",
-      "/publications/2026_100_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_102_conservation of pseudo/index.html",
+      "/publications/2026_101_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_100_unified-light-matter-metric/index.html",
       "/publications/2026_099_four-in-one-parallel/index.html",
       "/publications/2025_098_circularly-polarized/index.html",
       "/publications/2025_097_spatial-distribution-and/index.html",
@@ -501,9 +501,9 @@
   {
     "listing": "/people/bourgeois-marc/index.html",
     "items": [
-      "/publications/2026_102_unified-light-matter-metric/index.html",
-      "/publications/2026_101_conservation of pseudo/index.html",
-      "/publications/2026_100_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_102_conservation of pseudo/index.html",
+      "/publications/2026_101_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_100_unified-light-matter-metric/index.html",
       "/publications/2025_098_circularly-polarized/index.html",
       "/publications/2025_095_probing-plasmonic-near-fields/index.html",
       "/publications/2025_094_conservation-of-optical/index.html",
@@ -569,7 +569,7 @@
   {
     "listing": "/people/khorasani-siamak/index.html",
     "items": [
-      "/publications/2026_101_conservation of pseudo/index.html",
+      "/publications/2026_102_conservation of pseudo/index.html",
       "/publications/2025_098_circularly-polarized/index.html",
       "/publications/2024_086_chiral_optical/index.html",
       "/publications/2023_082_a_composite_electrodynamic/index.html",
@@ -655,7 +655,7 @@
   {
     "listing": "/research/fast_electron_nano-spectroscopy/index.html",
     "items": [
-      "/publications/2026_100_probing-plasmonic-oscillations/index.html",
+      "/publications/2026_101_probing-plasmonic-oscillations/index.html",
       "/publications/2025_097_spatial-distribution-and/index.html",
       "/publications/2025_095_probing-plasmonic-near-fields/index.html",
       "/publications/2025_093_substrate_matters/index.html",
@@ -705,8 +705,8 @@
   {
     "listing": "/research/nanophotonics-quantum_optics/index.html",
     "items": [
-      "/publications/2026_102_unified-light-matter-metric/index.html",
-      "/publications/2026_101_conservation of pseudo/index.html",
+      "/publications/2026_102_conservation of pseudo/index.html",
+      "/publications/2026_100_unified-light-matter-metric/index.html",
       "/publications/2026_099_four-in-one-parallel/index.html",
       "/publications/2025_098_circularly-polarized/index.html",
       "/publications/2025_096_strongly_coupled_photonic/index.html",
