@@ -3,12 +3,12 @@ title: "Unified light-matter metric of molecular and nanophotonic chirality"
 author: ["Kevin N. Moser","Marc R. Bourgeois","David J. Masiello"]
 categories: 
     - "nanophotonics-quantum_optics"
-url_source: ""
-url_preprint: "https://arxiv.org/abs/2609.13109"
+url_source: "https://journals.aps.org/prl/abstract/10.1103/ttlv-f17t"
+# url_preprint: "https://arxiv.org/abs/2609.13109"
 journ: "Physical Review Letters"
-issue: 
-page: "accepted"
+issue: 137
+page: "266901"
 year: 2026
-pub_number: 102
+pub_number: 100
 image: "featured.png"
 ---
